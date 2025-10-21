@@ -1,0 +1,10 @@
+
+RewriteOptions inherit
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^reparacionbicicletaselectricas\.cl$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.reparacionbicicletaselectricas\.cl$
+RewriteRule ^/?$ "http\:\/\/www\.electricbikerepair\.cl" [R=301,L]
+RewriteCond %{HTTP_HOST} ^reparacionvehiculoselectricos\.cl$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.reparacionvehiculoselectricos\.cl$
+RewriteRule ^/?$ "http\:\/\/www\.electricbikerepair\.cl" [R=301,L]
